@@ -1,0 +1,102 @@
+{
+  "report_title": "PlastiPro Quality Incident Summary",
+  "company_name": "PlastiPro",
+  "location": "Vadodara",
+  "report_generation_date": "2026-12-09",
+  "executive_summary": "Thirty complaints were analysed across five suspected defect categories, with Sealing Defect, Labelling Defect, Material Defect and Packaging Damage each accounting for 20.0% of complaints, and Cracking Defect at 16.67%.",
+  "reporting_period": "2026-10-03 to 2026-11-12",
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ]
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ]
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ]
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ]
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ]
+    }
+  ],
+  "key_findings": [
+    "Sealing Defect, Labelling Defect, Material Defect and Packaging Damage each have equal complaint counts (6 each), while Cracking Defect has the lowest count (5).",
+    "All suspected defect categories have high confidence in their common defect descriptions.",
+    "Complaint PP080 is unclassified due to insufficient evidence to determine the suspected cause."
+  ],
+  "recommended_actions": [
+    "Conduct detailed inspections of sealing processes to address open packages and leaks.",
+    "Review labelling procedures to ensure accuracy and clarity of printed information.",
+    "Investigate material strength and durability to prevent weak or brittle packaging.",
+    "Assess handling and transportation protocols to minimize physical damage to containers.",
+    "Prioritise investigation of complaint PP080 due to insufficient evidence for cause assignment."
+  ],
+  "validation": {
+    "status": "Passed",
+    "missing_ids": [],
+    "duplicate_ids": []
+  },
+  "safety_incidents_flagged": [
+    "PP065",
+    "PP055",
+    "PP092",
+    "PP104",
+    "PP004",
+    "PP066"
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

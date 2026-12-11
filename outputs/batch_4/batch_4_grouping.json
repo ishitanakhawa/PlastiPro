@@ -1,0 +1,92 @@
+{
+  "batch_name": "Batch 4",
+  "groups": [
+    {
+      "group_id": "G001",
+      "cause_category": "Sealing Defect",
+      "complaint_ids": ["PP097", "PP114", "PP118"],
+      "complaint_count": 3,
+      "common_defect": "Improperly closed caps, leakage, and weak package sealing.",
+      "evidence": [
+        "liquid was leaking from improperly closed caps",
+        "caps were not sealed properly",
+        "packages were found open due to weak sealing"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G002",
+      "cause_category": "Material Defect",
+      "complaint_ids": ["PP092", "PP101", "PP104", "PP105", "PP107", "PP109", "PP113", "PP120"],
+      "complaint_count": 8,
+      "common_defect": "Unusually thin, uneven, weak, or brittle packaging material.",
+      "evidence": [
+        "plastic material used in the packaging was unusually thin",
+        "plastic containers appeared to have uneven thickness",
+        "packaging material was brittle and broke easily",
+        "weak packaging material that bends easily",
+        "plastic containers appeared to have uneven thickness",
+        "plastic containers appeared to have uneven thickness",
+        "packaging material was brittle and broke easily",
+        "packaging material was brittle and broke easily"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G003",
+      "cause_category": "Packaging Damage",
+      "complaint_ids": ["PP094", "PP098", "PP099", "PP106", "PP111", "PP116", "PP117"],
+      "complaint_count": 7,
+      "common_defect": "Packages or delivered containers reported as damaged, scratched, dented, or crushed during transportation.",
+      "evidence": [
+        "packages were found damaged when received",
+        "scratches and dents on delivered containers",
+        "scratches and dents on delivered containers",
+        "scratches and dents on delivered containers",
+        "packaging was crushed during transportation",
+        "packaging was crushed during transportation",
+        "packages were found damaged when received"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G004",
+      "cause_category": "Labelling Defect",
+      "complaint_ids": ["PP091", "PP093", "PP100", "PP103", "PP108", "PP110", "PP112", "PP115", "PP119"],
+      "complaint_count": 9,
+      "common_defect": "Labels placed upside down, incorrectly printed, missing product information, or containing unclear batch numbers.",
+      "evidence": [
+        "labels were placed upside down",
+        "incorrectly printed labels",
+        "printed batch number was unclear and difficult to read",
+        "incorrectly printed labels",
+        "missing product information on their labels",
+        "missing product information on their labels",
+        "printed batch number was unclear and difficult to read",
+        "missing product information on their labels",
+        "product labels were placed upside down"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G005",
+      "cause_category": "Cracking Defect",
+      "complaint_ids": ["PP095", "PP096"],
+      "complaint_count": 2,
+      "common_defect": "Plastic containers explicitly reported as cracked during inspection.",
+      "evidence": [
+        "plastic containers were found cracked",
+        "plastic containers were found cracked"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "unclassified_complaints": [
+    {
+      "complaint_id": "PP102",
+      "reason": "Containers broke during normal handling, but the complaint does not establish whether the breakage resulted from material weakness, a structural cracking defect, or another cause. Human review is required."
+    }
+  ],
+  "total_complaints_processed": 30,
+  "grouping_status": "Completed"
+}

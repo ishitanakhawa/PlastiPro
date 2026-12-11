@@ -1,0 +1,161 @@
+{
+  "report_title": "PlastiPro Quality Incident Report - Batch 4",
+  "location": "Vadodara",
+  "executive_summary": "A total of 30 complaints were processed for Batch 4 during the period 2026-10-02 to 2026-11-10. Labelling Defect was the most frequently reported category with 9 complaints (30.00%), followed by Material Defect with 8 complaints (26.67%) and Packaging Damage with 7 complaints (23.33%). Sealing Defect accounted for 3 complaints (10.00%), while Cracking Defect accounted for 2 complaints (6.67%). One complaint (PP102) remained Unclear / Unclassified (3.33%) because the available information was insufficient to determine the cause of breakage. All suspected causes remain unconfirmed and require appropriate investigation. Verification passed because all 30 original complaint IDs were accounted for exactly once.",
+  "reporting_period": {
+    "start_date": "2026-10-02",
+    "end_date": "2026-11-10"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 3,
+      "percentage": 10.00,
+      "complaint_ids": ["PP097", "PP114", "PP118"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 8,
+      "percentage": 26.67,
+      "complaint_ids": ["PP092", "PP101", "PP104", "PP105", "PP107", "PP109", "PP113", "PP120"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 7,
+      "percentage": 23.33,
+      "complaint_ids": ["PP094", "PP098", "PP099", "PP106", "PP111", "PP116", "PP117"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 9,
+      "percentage": 30.00,
+      "complaint_ids": ["PP091", "PP093", "PP100", "PP103", "PP108", "PP110", "PP112", "PP115", "PP119"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 2,
+      "percentage": 6.67,
+      "complaint_ids": ["PP095", "PP096"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Unclear / Unclassified",
+      "count": 1,
+      "percentage": 3.33,
+      "complaint_ids": ["PP102"],
+      "cause_status": "Requires human review"
+    }
+  ],
+  "key_findings": [
+    "Labelling Defect was the most frequently reported category, accounting for 9 complaints (30.00%). Issues included upside-down labels, incorrect printing, missing product information, and unclear batch numbers.",
+    "Material Defect was the second most frequent category, with 8 complaints (26.67%). Reports described unusually thin, uneven, weak, or brittle packaging material.",
+    "Packaging Damage accounted for 7 complaints (23.33%), including scratches, dents, damaged packages, and packaging crushed during transportation.",
+    "Sealing Defect accounted for 3 complaints (10.00%), involving leakage from improperly closed caps and weak package sealing.",
+    "Cracking Defect accounted for 2 complaints (6.67%). Both complaints reported plastic containers found cracked during inspection.",
+    "PP102 remains Unclear / Unclassified because the report that containers broke during normal handling does not establish the underlying cause. Human review is required.",
+    "All 30 complaint IDs from PP091 to PP120 were accounted for exactly once. No missing, duplicate, or unexpected IDs were identified.",
+    "Twelve records were received from the source Safety Incident Note and must be reviewed by an authorized person. Their suspected defect categories are not confirmed root causes."
+  ],
+  "recommended_actions": [
+    "Labelling Defect: Inspect label placement and printing processes. Check that product information and batch numbers are complete, correctly positioned, and readable before dispatch.",
+    "Material Defect: Inspect raw material quality and packaging thickness. Conduct appropriate checks for material strength, thickness consistency, and brittleness.",
+    "Packaging Damage: Review packaging protection, storage, loading, and transportation handling procedures. Inspect damaged deliveries to identify where damage may have occurred.",
+    "Sealing Defect: Inspect cap-closing and sealing equipment. Check sealing settings and examine affected packages for leakage or incomplete closure.",
+    "Cracking Defect: Inspect cracked containers and review relevant production and quality inspection records to identify possible contributing factors.",
+    "Unclear Complaint PP102: Conduct a human investigation and inspect the affected containers and available evidence before assigning a defect category or cause.",
+    "Safety Incident Notes: Ensure all twelve flagged records receive human review, with findings and any required corrective actions documented.",
+    "Do not confirm any suspected cause until it has been supported by investigation and appropriate inspection evidence."
+  ],
+  "validation": {
+    "status": "Passed",
+    "original_complaint_count": 30,
+    "grouped_complaint_count": 29,
+    "unclassified_count": 1,
+    "total_accounted_for": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": [],
+    "verification_status": "Passed"
+  },
+  "safety_incidents_flagged": [
+    {
+      "complaint_id": "PP092",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. The packaging material was reported as unusually thin.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP099",
+      "category": "Packaging Damage",
+      "reason": "Source is Safety Incident Note. Scratches and dents were reported on delivered containers.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP100",
+      "category": "Labelling Defect",
+      "reason": "Source is Safety Incident Note. The printed batch number was reported as unclear and difficult to read.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP101",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. Plastic containers were reported to have uneven thickness.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP104",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. The packaging material was reported as brittle and easily breakable.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP106",
+      "category": "Packaging Damage",
+      "reason": "Source is Safety Incident Note. Scratches and dents were reported on delivered containers.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP109",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. Plastic containers were reported to have uneven thickness.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP110",
+      "category": "Labelling Defect",
+      "reason": "Source is Safety Incident Note. Product information was reported missing from package labels.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP111",
+      "category": "Packaging Damage",
+      "reason": "Source is Safety Incident Note. Packaging was reported as crushed during transportation.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP112",
+      "category": "Labelling Defect",
+      "reason": "Source is Safety Incident Note. The printed batch number was reported as unclear and difficult to read.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP113",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. The packaging material was reported as brittle and easily breakable.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP120",
+      "category": "Material Defect",
+      "reason": "Source is Safety Incident Note. The packaging material was reported as brittle and easily breakable.",
+      "human_review_required": true
+    }
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

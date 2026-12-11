@@ -1,0 +1,99 @@
+{
+  "batch_name": "Batch 1",
+  "total_complaints": 30,
+  "categories": [
+    {
+      "category": "Sealing Defect",
+      "complaint_ids": [
+        "PP001",
+        "PP002",
+        "PP006",
+        "PP009",
+        "PP010",
+        "PP014",
+        "PP023",
+        "PP029"
+      ],
+      "count": 8,
+      "reason": "These complaints report leaking bottles, improperly sealed caps, or packages found open due to weak sealing. The suspected cause is Sealing Defect, supported by the supplied evidence. Root causes remain unconfirmed."
+    },
+    {
+      "category": "Labelling Defect",
+      "complaint_ids": ["PP003", "PP005", "PP012", "PP018", "PP030"],
+      "count": 5,
+      "reason": "These complaints report incorrectly positioned labels, unclear printed batch numbers, or missing product information on labels. The supplied evidence supports the suspected Labelling Defect classification."
+    },
+    {
+      "category": "Cracking Defect",
+      "complaint_ids": ["PP007", "PP011", "PP013", "PP020", "PP021", "PP022"],
+      "count": 6,
+      "reason": "These complaints report cracked plastic containers or cracks on the sides of delivered bottles. The supplied evidence supports the suspected Cracking Defect classification."
+    },
+    {
+      "category": "Material Defect",
+      "complaint_ids": ["PP015", "PP019", "PP025", "PP027"],
+      "count": 4,
+      "reason": "These complaints report weak packaging material, easily bending material, uneven container thickness, or unusually thin plastic material. The supplied evidence supports the suspected Material Defect classification."
+    },
+    {
+      "category": "Packaging Damage",
+      "complaint_ids": [
+        "PP004",
+        "PP008",
+        "PP016",
+        "PP017",
+        "PP024",
+        "PP026",
+        "PP028"
+      ],
+      "count": 7,
+      "reason": "These complaints report damaged packages, scratches, dents, damaged outer packaging, or packaging crushed during transportation. The supplied evidence supports the suspected Packaging Damage classification."
+    },
+    {
+      "category": "Unclear / Unclassified",
+      "complaint_ids": [],
+      "count": 0,
+      "reason": "All 30 supplied complaints contain a suspected cause and supporting evidence that match one of the five predefined defect categories. No complaint required classification as Unclear / Unclassified."
+    }
+  ],
+  "human_review_required": [
+    "PP001",
+    "PP002",
+    "PP003",
+    "PP004",
+    "PP005",
+    "PP006",
+    "PP007",
+    "PP008",
+    "PP009",
+    "PP010",
+    "PP011",
+    "PP012",
+    "PP013",
+    "PP014",
+    "PP015",
+    "PP016",
+    "PP017",
+    "PP018",
+    "PP019",
+    "PP020",
+    "PP021",
+    "PP022",
+    "PP023",
+    "PP024",
+    "PP025",
+    "PP026",
+    "PP027",
+    "PP028",
+    "PP029",
+    "PP030"
+  ],
+  "validation": {
+    "input_count": 30,
+    "grouped_count": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": [],
+    "total_count_verified": true
+  }
+}

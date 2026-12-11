@@ -1,0 +1,61 @@
+{
+  "batch_name": "Batch 1",
+  "original_total": 30,
+  "grouped_total": 30,
+  "category_summary": [
+    {
+      "category": "Sealing Defect",
+      "count": 8,
+      "percentage": 26.67
+    },
+    {
+      "category": "Labelling Defect",
+      "count": 5,
+      "percentage": 16.67
+    },
+    {
+      "category": "Cracking Defect",
+      "count": 6,
+      "percentage": 20.0
+    },
+    {
+      "category": "Material Defect",
+      "count": 4,
+      "percentage": 13.33
+    },
+    {
+      "category": "Packaging Damage",
+      "count": 7,
+      "percentage": 23.33
+    },
+    {
+      "category": "Unclear / Unclassified",
+      "count": 0,
+      "percentage": 0.0
+    }
+  ],
+  "unclassified_count": 0,
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "total_accounted_for": 30,
+  "verification_status": "Passed",
+  "verification_passed": true,
+  "verification_notes": [
+    "Original total of 30 complaints matches the grouped total of 30 complaints.",
+    "Sealing Defect contains 8 complaint IDs.",
+    "Labelling Defect contains 5 complaint IDs.",
+    "Cracking Defect contains 6 complaint IDs.",
+    "Material Defect contains 4 complaint IDs.",
+    "Packaging Damage contains 7 complaint IDs.",
+    "Unclear / Unclassified contains 0 complaint IDs and is included in the total.",
+    "All 30 complaint IDs from PP001 to PP030 are accounted for exactly once.",
+    "No missing complaint IDs were identified.",
+    "No duplicate complaint IDs were identified.",
+    "No unexpected complaint IDs were identified.",
+    "The sum of all category counts equals 30.",
+    "All category percentages were calculated using 30 as the denominator and rounded to two decimal places.",
+    "All complaints are flagged for human review in the Prompt 2 output.",
+    "Successful count verification does not confirm that suspected defect classifications are actual root causes. Human verification is still required."
+  ]
+}

@@ -1,0 +1,82 @@
+# Prompt 1 Evaluation – Complaint Information Extraction
+
+**Project:** PlastiPro AI-Powered Quality Incident Workflow  
+**Prompt Name:** Complaint Information Extraction  
+**Prompt Version:** 1.0  
+**Test Dataset:** test_cases.csv  
+**Total Test Complaints:** 30  
+**Evaluation Status:** Completed
+
+## 1. Testing Objective
+
+The objective of this test was to evaluate whether Prompt 1 could accurately extract structured information from 30 selected PlastiPro complaint records.
+
+The prompt was tested to check whether it could identify complaint details, preserve original information, classify suspected defects and handle missing or uncertain information without inventing facts.
+
+## 2. Testing Procedure
+
+1. The 30 selected complaint records from test_cases.csv were supplied to the AI.
+2. Prompt 1 was executed using all 30 complaints.
+3. The AI generated structured JSON records containing the required extraction fields.
+4. The output was reviewed for completeness and correct handling of uncertain information.
+5. The extracted results were prepared for comparison with the original complaint records and evaluation answer key.
+
+The ground_truth.csv and answer_key.csv were not supplied to the AI during extraction.
+
+## 3. Testing Results
+
+- Total complaints submitted: 30
+- Total structured complaint records generated: 30
+- Output format: JSON
+- Required extraction fields: 14
+- Predefined suspected defect categories: 5
+- Unclear classification option: Available
+- Missing information handling: Implemented
+- Evidence extraction: Implemented
+- Verification-required field: Implemented
+
+## 4. Observations
+
+1. The AI generated structured JSON records for all 30 selected complaints.
+2. The output included the required extraction fields, such as complaint ID, description, date, location, department, source and quantity affected.
+3. The who field was kept null when the reporter's identity was not provided.
+4. Missing information was identified instead of being filled with invented details.
+5. Suspected causes were kept separate from confirmed root causes.
+6. Evidence was included to support the suspected defect classification.
+7. Complaint PP080 was assigned the value Unclear because the available description did not establish whether the issue resulted from weak material, cracking or physical packaging damage.
+8. The output was generated as structured JSON suitable for the next processing stage.
+
+## 5. Comparison with Earlier Testing
+
+The initial 10-complaint evaluation identified two observations:
+
+- PP014: Location was incorrectly listed as missing even though the location field was populated.
+- PP032: The reporter was identified as Customer even though no reporter name was supplied.
+
+In the later 30-complaint output, these issues were handled more appropriately: PP014's populated location was not treated as missing, and PP032's who field was null.
+
+## 6. Limitations and Further Evaluation
+
+The generation of 30 JSON records confirms that the prompt processed the selected test sample. However, this alone does not establish 100% extraction accuracy.
+
+A detailed comparison is still required to evaluate:
+
+- Correctness of suspected cause classifications.
+- Accuracy of dates and source fields.
+- Accuracy of department and location fields.
+- Accuracy of affected quantities.
+- Correct handling of missing information.
+- Preservation of original complaint IDs.
+- Accuracy and relevance of supporting evidence.
+
+These checks will be recorded in the Prompt 1 Scoring sheet using the original test records and answer key.
+
+## 7. Conclusion
+
+Prompt 1 successfully generated structured JSON extraction results for all 30 selected complaints. The output demonstrated handling of missing information, evidence extraction and uncertain defect classification.
+
+The PP080 complaint was appropriately kept Unclear rather than being forced into a predefined category.
+
+The earlier observations involving PP014 and PP032 were handled more appropriately in the later 30-complaint output.
+
+The prompt is ready for detailed field-level evaluation. Final accuracy and performance scores have been recorded in `evaluation/evaluation_scoring_sheet.xlsx`.

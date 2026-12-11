@@ -1,0 +1,34 @@
+# Prompt 3 Evaluation – Complaint Counting and Verification
+
+**Prompt Version:** 1.0  
+**Test Sample:** 30 Complaints
+
+## Results
+
+- Original complaints: 30
+- Classified complaints: 29
+- Unclassified complaints: 1
+- Sealing Defect: 6 (20.00%)
+- Labelling Defect: 6 (20.00%)
+- Cracking Defect: 5 (16.67%)
+- Material Defect: 6 (20.00%)
+- Packaging Damage: 6 (20.00%)
+- Missing IDs: 0
+- Duplicate IDs: 0
+- Unexpected IDs: 0
+- Total accounted for: 30
+- Verification status: Passed
+
+## Observations
+
+1. All 30 original complaint IDs were checked.
+2. All five category counts matched their respective complaint ID lists.
+3. PP080 was correctly counted separately as unclassified.
+4. The five classified groups contained 29 unique complaint IDs.
+5. The classified and unclassified totals added up to 30.
+6. Percentages were calculated using the original total of 30 complaints.
+7. No missing, duplicate or unexpected IDs were identified.
+
+## Conclusion
+
+Prompt 3 successfully counted and verified all 30 complaints in one execution. All category counts, percentages and complaint ID checks were consistent. The final verification status was Passed. Suspected defect categories were kept separate from confirmed root causes.

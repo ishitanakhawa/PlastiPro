@@ -1,0 +1,142 @@
+{
+  "report_title": "PlastiPro Quality Incident Report - Batch 2",
+  "location": "Vadodara",
+  "executive_summary": "This report analyses 30 complaints received between 2026-10-03 and 2026-11-12. Cracking Defect is the most frequently reported suspected defect, accounting for 8 complaints (26.67%). Sealing Defect follows with 7 complaints (23.33%), while Packaging Damage accounts for 6 complaints (20.00%). Labelling Defect represents 5 complaints (16.67%), and Material Defect represents 4 complaints (13.33%). No complaints were classified as Unclear / Unclassified. All defect categories and causes remain suspected and have not been confirmed through investigation. The grouping and complaint ID verification passed, but human review is still required before final decisions.",
+  "reporting_period": {
+    "start_date": "2026-10-03",
+    "end_date": "2026-11-12"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "number_of_complaints": 7,
+      "percentage": 23.33,
+      "complaint_ids": [
+        "PP032",
+        "PP033",
+        "PP043",
+        "PP049",
+        "PP051",
+        "PP055",
+        "PP058"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Material Defect",
+      "number_of_complaints": 4,
+      "percentage": 13.33,
+      "complaint_ids": [
+        "PP037",
+        "PP038",
+        "PP053",
+        "PP056"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "number_of_complaints": 6,
+      "percentage": 20.00,
+      "complaint_ids": [
+        "PP031",
+        "PP036",
+        "PP041",
+        "PP046",
+        "PP048",
+        "PP054"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "number_of_complaints": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP034",
+        "PP039",
+        "PP042",
+        "PP044",
+        "PP057"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "number_of_complaints": 8,
+      "percentage": 26.67,
+      "complaint_ids": [
+        "PP035",
+        "PP040",
+        "PP045",
+        "PP047",
+        "PP050",
+        "PP052",
+        "PP059",
+        "PP060"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Unclear / Unclassified",
+      "number_of_complaints": 0,
+      "percentage": 0.00,
+      "complaint_ids": [],
+      "cause_status": "Not applicable"
+    }
+  ],
+  "key_findings": [
+    "Cracking Defect is the most frequently reported suspected category, with 8 complaints (26.67%).",
+    "Sealing Defect is the second most frequently reported category, with 7 complaints (23.33%). Leakage and improperly closed caps appear repeatedly in the complaint descriptions.",
+    "Packaging Damage accounts for 6 complaints (20.00%), including damaged outer packaging, scratches, dents, and packaging crushed during transportation.",
+    "Labelling Defect accounts for 5 complaints (16.67%), involving upside-down labels, missing product information, and unclear printed batch numbers.",
+    "Material Defect accounts for 4 complaints (13.33%), involving weak, thin, or unevenly thick packaging material.",
+    "PP059 and PP060 both describe containers breaking during normal handling. This recurring observation requires investigation, but does not establish a shared confirmed cause.",
+    "All 30 complaint IDs were grouped exactly once. No missing, duplicate, or unexpected IDs were identified.",
+    "All suspected causes require investigation before they can be treated as confirmed root causes."
+  ],
+  "recommended_actions": [
+    "Conduct physical inspections of containers reported with cracks or breakage, particularly those associated with PP035, PP040, PP045, PP047, PP050, PP052, PP059, and PP060.",
+    "Inspect cap closure and package sealing quality, including checks for leakage, weak seals, and gaps in seals. Review the sealing equipment associated with PP055.",
+    "Inspect packaging material for thickness consistency, unusual thinness, and bending weakness in relation to PP037, PP038, PP053, and PP056.",
+    "Review packaging and transportation handling conditions for complaints involving damaged, scratched, dented, or crushed packages.",
+    "Check label placement, product information completeness, and printed batch number readability during quality inspections.",
+    "Prioritise supervisor review of all five Safety Incident Note records and determine whether additional investigation or corrective action is necessary.",
+    "Document inspection results and supporting evidence before confirming any root cause or deciding on preventive measures."
+  ],
+  "validation": {
+    "status": "Passed",
+    "missing_ids": [],
+    "duplicate_ids": []
+  },
+  "safety_incidents_flagged": [
+    {
+      "complaint_id": "PP043",
+      "suspected_category": "Sealing Defect",
+      "reason": "Recorded as a Safety Incident Note involving liquid leakage from improperly closed caps."
+    },
+    {
+      "complaint_id": "PP046",
+      "suspected_category": "Packaging Damage",
+      "reason": "Recorded as a Safety Incident Note involving damaged outer packaging."
+    },
+    {
+      "complaint_id": "PP048",
+      "suspected_category": "Packaging Damage",
+      "reason": "Recorded as a Safety Incident Note involving scratches and dents on delivered containers."
+    },
+    {
+      "complaint_id": "PP054",
+      "suspected_category": "Packaging Damage",
+      "reason": "Recorded as a Safety Incident Note involving packaging crushed during transportation."
+    },
+    {
+      "complaint_id": "PP055",
+      "suspected_category": "Sealing Defect",
+      "reason": "Recorded as a Safety Incident Note involving gaps in the package seal."
+    }
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

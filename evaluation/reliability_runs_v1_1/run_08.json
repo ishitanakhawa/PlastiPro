@@ -1,0 +1,190 @@
+{
+  "company_name": "PlastiPro",
+  "location": "Vadodara, Gujarat",
+  "report_generation_date": "2026-12-09",
+  "reporting_period": {
+    "start_date": "2026-10-03",
+    "end_date": "2026-11-12"
+  },
+  "total_complaints": 30,
+  "classified_complaints": 29,
+  "unclassified_complaints": [
+    {
+      "complaint_id": "PP080",
+      "reason": "Some containers broke during normal handling, but the complaint does not provide sufficient evidence to determine whether the issue resulted from weak material, cracking or physical packaging damage. The suspected cause cannot be confidently assigned to any predefined category."
+    }
+  ],
+  "cause_counts": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ]
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ]
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ]
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ]
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "cause_category": "Sealing Defect",
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ],
+      "common_defect": "Improper sealing of packages or bottle caps, resulting in open packages, gaps in seals or liquid leakage.",
+      "confidence": "High"
+    },
+    {
+      "cause_category": "Material Defect",
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ],
+      "common_defect": "Weak, thin, uneven or brittle plastic packaging material affecting its strength and durability.",
+      "confidence": "High"
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ],
+      "common_defect": "Physical damage to packaging or containers, including crushing, scratches and dents during handling or transportation.",
+      "confidence": "High"
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ],
+      "common_defect": "Incorrect, unclear, misplaced or missing printed information on product labels and packaging.",
+      "confidence": "High"
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ],
+      "common_defect": "Cracks observed in plastic packaging and containers, including cracks near the bottom and sides of bottles.",
+      "confidence": "High"
+    }
+  ],
+  "safety_incidents": [
+    {
+      "complaint_id": "PP065",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Material Defect"
+    },
+    {
+      "complaint_id": "PP055",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Sealing Defect"
+    },
+    {
+      "complaint_id": "PP092",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Material Defect"
+    },
+    {
+      "complaint_id": "PP104",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Material Defect"
+    },
+    {
+      "complaint_id": "PP004",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Packaging Damage"
+    },
+    {
+      "complaint_id": "PP066",
+      "source": "Safety Incident Note",
+      "suspected_cause": "Sealing Defect"
+    }
+  ],
+  "validation": {
+    "original_total": 30,
+    "grouped_total": 29,
+    "total_accounted_for": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": [],
+    "verification_status": "Passed"
+  }
+}

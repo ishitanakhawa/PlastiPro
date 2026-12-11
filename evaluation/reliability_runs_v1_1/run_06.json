@@ -1,0 +1,102 @@
+{
+  "company_name": "PlastiPro",
+  "location": "Vadodara, Gujarat",
+  "report_generation_date": "2026-12-09",
+  "reporting_period": {
+    "start_date": "2026-10-03",
+    "end_date": "2026-11-12"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ]
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ]
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ]
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ]
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ]
+    }
+  ],
+  "key_findings": [
+    "Sealing Defect, Labelling Defect, Material Defect, and Packaging Damage each account for 20% of complaints, while Cracking Defect represents 16.67%.",
+    "Material Defect is the most frequently reported category with 6 complaints.",
+    "PP065, PP055, PP092, PP104, and PP004 are flagged as safety incidents requiring immediate attention."
+  ],
+  "recommended_actions": [
+    "Conduct detailed inspections for sealing quality to prevent leaks.",
+    "Review labelling processes to ensure accuracy and clarity.",
+    "Investigate material strength and durability to address brittleness.",
+    "Assess handling procedures to minimize physical damage during transportation.",
+    "Implement additional checks for cracking in packaging to prevent product failure."
+  ],
+  "validation": {
+    "status": "Passed",
+    "missing_ids": [],
+    "duplicate_ids": []
+  },
+  "safety_incidents_flagged": [
+    "PP065",
+    "PP055",
+    "PP092",
+    "PP104",
+    "PP004"
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

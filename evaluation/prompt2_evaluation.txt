@@ -1,0 +1,29 @@
+# Prompt 2 Evaluation – Root-Cause Grouping
+
+**Prompt Version:** 1.0  
+**Test Sample:** 30 Complaints
+
+## Results
+
+- Total complaints processed: 30
+- Total classified complaints: 29
+- Total unclassified complaints: 1
+- Number of groups created: 5
+- Missing complaint IDs: 0
+- Duplicate complaint IDs: 0
+- All complaint IDs preserved exactly once: Yes
+- Group IDs unique: Yes
+- Evidence provided for every group: Yes
+- Grouping status: Completed
+
+## Observations
+
+1. All five predefined defect categories were used.
+2. PP080 was correctly kept unclassified because the evidence was insufficient.
+3. PP065 and PP092 have identical complaint descriptions.
+4. PP055 and PP066 also have identical complaint descriptions.
+5. All groups were assigned High confidence. Some groups contain different forms of the same broad defect category, so confidence levels should be reviewed.
+
+## Conclusion
+
+Prompt 2 successfully processed all 30 complaints and preserved every complaint ID without missing or duplicate entries. The grouping structure was correct. Against the answer key, 29 of 30 categories match; PP080 is intentionally unclassified because the complaint text is ambiguous and requires human review. Minor observations remain regarding repeated complaint descriptions and confidence assignment.

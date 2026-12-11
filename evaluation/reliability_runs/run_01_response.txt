@@ -1,0 +1,127 @@
+{
+  "company_name": "PlastiPro",
+  "location": "Vadodara, Gujarat",
+  "report_generation_date": "2026-12-09",
+  "reporting_period": {
+    "start_date": "2026-10-03",
+    "end_date": "2026-11-12"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ]
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ]
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ]
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ]
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ]
+    }
+  ],
+  "key_findings": [
+    "Sealing Defect, Labelling Defect, Material Defect and Packaging Damage each account for 20% of complaints, while Cracking Defect represents 16.67%."
+  ],
+  "recommended_actions": [
+    "Conduct detailed inspections of sealing processes to identify gaps in seals.",
+    "Review labelling procedures to ensure accuracy and clarity of printed information.",
+    "Investigate material strength and durability for potential weaknesses.",
+    "Check for physical damage during handling and transportation."
+  ],
+  "validation": {
+    "status": "Passed",
+    "original_total": 30,
+    "total_accounted_for": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": []
+  },
+  "unclassified_complaints": [
+    {
+      "complaint_id": "PP080",
+      "reason": "Some containers broke during normal handling, but the complaint does not provide sufficient evidence to determine whether the issue resulted from weak material, cracking or physical packaging damage. The suspected cause cannot be confidently assigned to any predefined category."
+    }
+  ],
+  "safety_incidents_flagged": [
+    {
+      "complaint_id": "PP065",
+      "reason": "Material Defect"
+    },
+    {
+      "complaint_id": "PP055",
+      "reason": "Sealing Defect"
+    },
+    {
+      "complaint_id": "PP092",
+      "reason": "Material Defect"
+    },
+    {
+      "complaint_id": "PP104",
+      "reason": "Material Defect"
+    },
+    {
+      "complaint_id": "PP004",
+      "reason": "Packaging Damage"
+    },
+    {
+      "complaint_id": "PP066",
+      "reason": "Sealing Defect"
+    }
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

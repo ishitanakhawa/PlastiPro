@@ -1,0 +1,56 @@
+# PlastiPro – Overall Testing Summary
+
+## 1. Testing Overview
+
+The PlastiPro AI workflow was tested using 30 selected synthetic complaint records from `data/test_cases.csv`. In addition, all 120 synthetic complaints in `data/complaints.csv` were processed in four batches of 30 (`outputs/batch_1/` to `outputs/batch_4/`) and verified against `data/ground_truth.csv`: every complaint ID is accounted for exactly once, extraction fields match the source dataset, and AI categories match the ground truth for 118/120 complaints. The two exceptions, PP080 and PP102, share the same ambiguous text ("Some containers broke during normal handling") and were left unclassified for human review.
+
+The workflow contains four prompts:
+1. Complaint Information Extraction
+2. Root-Cause Grouping
+3. Complaint Counting and Verification
+4. Structured Incident Report Generation
+
+The answer key (`evaluation/answer_key.csv`) was used only for evaluation and was not supplied to the AI prompts.
+
+## 2. Overall Test Results
+
+| Prompt | Result | Key evidence |
+|---|---|---|
+| Prompt 1 – Extraction | Partly Correct | 30/30 records extracted; all checked fields correct except PP080 suspected cause is `Unclear` instead of answer-key `Cracking Defect`. |
+| Prompt 2 – Grouping | Partly Correct | 29/30 categories match answer key; PP080 kept unclassified for human review; all IDs preserved once. |
+| Prompt 3 – Counting | Partly Correct | ID verification passed; Cracking Defect = 5 and Unclassified = 1 because of PP080; total = 30. |
+| Prompt 4 – Reporting | Partly Correct | Structured report complete; counts match Prompt 3; safety incidents flagged; report generation date corrected in JSON copy. |
+
+Detailed scoring is in `evaluation/evaluation_scoring_sheet.xlsx`.
+
+## 3. Key Findings
+
+- Prompt 1 extracted all 30 records with correct IDs, dates, sources, departments, locations and quantities.
+- Prompt 2 grouped complaints into five categories and preserved every complaint ID exactly once.
+- Prompt 3 verified that all 30 original IDs were accounted for with no missing, duplicate or unexpected IDs.
+- Prompt 4 generated a structured report with company name, reporting period, counts, key findings, recommendations, validation summary, safety flags and pending supervisor approval.
+- PP080 is a known ambiguous case: "Some containers broke during normal handling" does not specify whether the issue is cracking, material weakness or packaging damage.
+
+## 4. Improvements Completed
+
+- Created ranked cause table: `outputs/ranked_cause_table.csv`.
+- Built pivot verification workbook: `evaluation/pivot_verification.xlsx`.
+- Completed scoring workbook: `evaluation/evaluation_scoring_sheet.xlsx`.
+- Investigated PP080: `evaluation/pp080_case_analysis.md`.
+- Added Prompt 1 v1.1 and Prompt 4 v1.1 improvements.
+- Updated workflow documentation with validation gates and human-review points.
+- Added reliability-testing script for local Ollama `qwen3:4b` runs.
+
+## 5. Testing Limitations
+
+- The scored 30-case evaluation used selected synthetic complaints; the full 120-record dataset was verified for coverage and category agreement but not scored field-by-field.
+- PP080 and PP102 show that ambiguous complaints require human review rather than forced classification.
+- ChatGPT Free and Gemini Free were each tested once on the same 30 complaints for Prompt 1 extraction only; see `documentation/ai_tool_comparison.md`.
+- Measured manual-vs-AI time savings were not recorded; illustrative estimates are documented in `evaluation/productivity_comparison.md` and clearly labelled as not measured.
+- The official university rubric was not found; see `evaluation/rubric_score.md`.
+
+## 6. Conclusion
+
+The four-prompt PlastiPro workflow successfully processed the 30-case test set from extraction to a structured incident report, and all 120 complaints were processed in batches with every ID verified. The main known issue is the ambiguous "containers broke during normal handling" text (PP080 and PP102), which is intentionally unclassified pending human review. All other complaint IDs were preserved and verified, and the workflow includes validation gates and supervisor approval before final use.
+
+Prompt 4 reliability testing with local Ollama `qwen3:4b` was run for two prompt versions. Prompt 4 v1.1 produced stable category counts across 10 runs but only 2/10 fully schema-compliant reports. Prompt 4 v1.2 produced report-shaped output in all 10 runs with stable counts, PP080 unclassified, all safety incidents flagged and approval Pending, but only 1/10 run contained every required key. Strict output validation is therefore required before supervisor review.

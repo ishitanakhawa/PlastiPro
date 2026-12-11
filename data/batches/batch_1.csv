@@ -1,0 +1,31 @@
+complaint_id,date,source,department,location,quantity_affected,complaint_text
+PP001,2026-10-18,Quality Inspection,Quality Control,Packaging Unit,99,Customer reported that bottles are leaking because the caps were not sealed properly.
+PP002,2026-11-07,Customer Feedback,Warehouse,Vadodara Factory,16,Customer reported that bottles are leaking because the caps were not sealed properly.
+PP003,2026-11-02,Quality Inspection,Transportation,Vadodara Factory,96,The product labels were placed upside down on several containers.
+PP004,2026-10-15,Safety Incident Note,Warehouse,Customer Delivery Location,5,Multiple packages were found damaged when received.
+PP005,2026-10-22,Quality Inspection,Packaging,Packaging Unit,48,The printed batch number was unclear and difficult to read.
+PP006,2026-10-25,Safety Incident Note,Production,Warehouse,82,Customer reported that bottles are leaking because the caps were not sealed properly.
+PP007,2026-10-30,Internal Complaint,Transportation,Vadodara Factory,15,Several plastic containers were found cracked during inspection.
+PP008,2026-11-10,Quality Inspection,Transportation,Warehouse,95,Customer reported scratches and dents on delivered containers.
+PP009,2026-11-12,Customer Feedback,Quality Control,Warehouse,34,Customer reported that bottles are leaking because the caps were not sealed properly.
+PP010,2026-10-18,Quality Inspection,Warehouse,Warehouse,52,Customer complained that liquid was leaking from improperly closed caps.
+PP011,2026-11-12,Quality Inspection,Packaging,Vadodara Factory,73,Customer reported cracks on the sides of delivered bottles.
+PP012,2026-10-30,Quality Inspection,Warehouse,Warehouse,92,The product labels were placed upside down on several containers.
+PP013,2026-10-15,Internal Complaint,Production,Warehouse,39,Several plastic containers were found cracked during inspection.
+PP014,2026-11-06,Internal Complaint,Packaging,Packaging Unit,55,Several packages were found open due to weak sealing.
+PP015,2026-10-17,Safety Incident Note,Quality Control,Packaging Unit,100,Customer reported weak packaging material that bends easily.
+PP016,2026-11-07,Quality Inspection,Warehouse,Warehouse,22,Multiple packages were found damaged when received.
+PP017,2026-10-06,Quality Inspection,Production,Vadodara Factory,85,Multiple packages were found damaged when received.
+PP018,2026-11-08,Internal Complaint,Production,Dispatch Area,81,The printed batch number was unclear and difficult to read.
+PP019,2026-11-05,Safety Incident Note,Production,Vadodara Factory,87,Some plastic containers appeared to have uneven thickness.
+PP020,2026-10-19,Internal Complaint,Warehouse,Packaging Unit,5,Several plastic containers were found cracked during inspection.
+PP021,2026-11-02,Quality Inspection,Production,Warehouse,24,Customer reported cracks on the sides of delivered bottles.
+PP022,2026-11-04,Safety Incident Note,Transportation,Vadodara Factory,67,Customer reported cracks on the sides of delivered bottles.
+PP023,2026-10-24,Customer Feedback,Packaging,Packaging Unit,35,Customer reported that bottles are leaking because the caps were not sealed properly.
+PP024,2026-10-06,Quality Inspection,Warehouse,Vadodara Factory,21,Several packages arrived with damaged outer packaging.
+PP025,2026-10-17,Internal Complaint,Transportation,Customer Delivery Location,32,Customer reported weak packaging material that bends easily.
+PP026,2026-10-20,Internal Complaint,Warehouse,Warehouse,71,The packaging was crushed during transportation.
+PP027,2026-10-16,Safety Incident Note,Quality Control,Vadodara Factory,7,The plastic material used in the packaging was unusually thin.
+PP028,2026-11-07,Customer Feedback,Quality Control,Vadodara Factory,95,The packaging was crushed during transportation.
+PP029,2026-10-05,Customer Feedback,Production,Warehouse,70,Several packages were found open due to weak sealing.
+PP030,2026-11-12,Quality Inspection,Warehouse,Packaging Unit,97,Some packages had missing product information on their labels.

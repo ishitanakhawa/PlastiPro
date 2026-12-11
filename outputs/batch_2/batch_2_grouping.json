@@ -1,0 +1,113 @@
+{
+  "batch_name": "Batch 2",
+  "total_complaints": 30,
+  "categories": [
+    {
+      "category": "Sealing Defect",
+      "complaint_ids": [
+        "PP032",
+        "PP033",
+        "PP043",
+        "PP049",
+        "PP051",
+        "PP055",
+        "PP058"
+      ],
+      "count": 7,
+      "reason": "These complaints describe liquid leakage, improperly closed caps, weak sealing, or gaps in package seals. The evidence suggests sealing-related defects, but the actual root causes are not confirmed."
+    },
+    {
+      "category": "Material Defect",
+      "complaint_ids": [
+        "PP037",
+        "PP038",
+        "PP053",
+        "PP056"
+      ],
+      "count": 4,
+      "reason": "These complaints mention weak packaging material, containers with uneven thickness, or unusually thin plastic material. These observations suggest possible material-related defects, which require further investigation."
+    },
+    {
+      "category": "Packaging Damage",
+      "complaint_ids": [
+        "PP031",
+        "PP036",
+        "PP041",
+        "PP046",
+        "PP048",
+        "PP054"
+      ],
+      "count": 6,
+      "reason": "These complaints describe damaged outer packaging, scratches, dents, or packaging crushed during transportation. The evidence indicates suspected packaging damage, but the exact causes are not confirmed."
+    },
+    {
+      "category": "Labelling Defect",
+      "complaint_ids": [
+        "PP034",
+        "PP039",
+        "PP042",
+        "PP044",
+        "PP057"
+      ],
+      "count": 5,
+      "reason": "These complaints mention upside-down labels, missing product information, or unclear printed batch numbers. The evidence suggests labelling-related defects."
+    },
+    {
+      "category": "Cracking Defect",
+      "complaint_ids": [
+        "PP035",
+        "PP040",
+        "PP045",
+        "PP047",
+        "PP050",
+        "PP052",
+        "PP059",
+        "PP060"
+      ],
+      "count": 8,
+      "reason": "These complaints describe cracks near the bottom or sides of packaging, cracked containers, or containers breaking during normal handling. These observations suggest suspected cracking defects, but their underlying causes are not confirmed."
+    },
+    {
+      "category": "Unclear / Unclassified",
+      "complaint_ids": [],
+      "count": 0,
+      "reason": "No complaints were left unclassified because the supplied descriptions provided sufficient evidence to assign each record to a suspected defect category."
+    }
+  ],
+  "human_review_required": [
+    "PP031",
+    "PP032",
+    "PP033",
+    "PP034",
+    "PP035",
+    "PP036",
+    "PP037",
+    "PP038",
+    "PP039",
+    "PP040",
+    "PP041",
+    "PP042",
+    "PP043",
+    "PP044",
+    "PP045",
+    "PP046",
+    "PP047",
+    "PP048",
+    "PP049",
+    "PP050",
+    "PP051",
+    "PP052",
+    "PP053",
+    "PP054",
+    "PP055",
+    "PP056",
+    "PP057",
+    "PP058",
+    "PP059",
+    "PP060"
+  ],
+  "validation": {
+    "total_grouped": 30,
+    "all_ids_used_once": true
+  }
+}

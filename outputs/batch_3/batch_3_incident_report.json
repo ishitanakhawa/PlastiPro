@@ -1,0 +1,126 @@
+{
+  "report_title": "PlastiPro Quality Incident Report - Batch 3",
+  "location": "Vadodara",
+  "executive_summary": "A total of 30 complaints from 2 October 2026 to 14 November 2026 were analysed for Batch 3. The complaints were grouped into five suspected defect categories, accounting for 29 classified complaints. One complaint, PP080, remains Unclear / Unclassified and requires human review. Packaging Damage was the most frequently reported suspected defect, with 8 complaints (26.67%). All suspected causes remain unconfirmed and require appropriate investigation. Five complaints were identified as Safety Incident Notes and must receive human review. Supervisor approval is pending.",
+  "reporting_period": {
+    "start_date": "2026-10-02",
+    "end_date": "2026-11-14"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 3,
+      "percentage": 10.00,
+      "complaint_ids": ["PP066", "PP088", "PP090"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": ["PP065", "PP070", "PP073", "PP081", "PP086"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 8,
+      "percentage": 26.67,
+      "complaint_ids": ["PP061", "PP068", "PP071", "PP075", "PP077", "PP082", "PP083", "PP087"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 7,
+      "percentage": 23.33,
+      "complaint_ids": ["PP064", "PP069", "PP072", "PP074", "PP076", "PP079", "PP085"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 6,
+      "percentage": 20.00,
+      "complaint_ids": ["PP062", "PP063", "PP067", "PP078", "PP084", "PP089"],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Unclear / Unclassified",
+      "count": 1,
+      "percentage": 3.33,
+      "complaint_ids": ["PP080"],
+      "cause_status": "Requires human review"
+    }
+  ],
+  "key_findings": [
+    "Packaging Damage is the most frequently reported suspected defect category, with 8 complaints representing 26.67% of the total.",
+    "Labelling Defect is the second most frequent category, with 7 complaints representing 23.33%.",
+    "Cracking Defect accounts for 6 complaints (20.00%).",
+    "Material Defect accounts for 5 complaints (16.67%), including reports of unusually thin and weak packaging material.",
+    "Sealing Defect accounts for 3 complaints (10.00%), including reports of gaps in package seals and improperly sealed caps.",
+    "PP080 describes containers breaking during normal handling, but the available evidence is insufficient to determine the suspected defect category confidently. It requires human investigation.",
+    "All 30 original complaint IDs have been accounted for exactly once, with no missing, duplicate, or unexpected IDs.",
+    "Five complaints originated from Safety Incident Notes and require human review."
+  ],
+  "recommended_actions": [
+    "Inspect affected containers and packaging for scratches, dents, and other physical damage. Review handling and transportation conditions.",
+    "Inspect cracked containers, particularly the reported cracks near the bottom and sides, to understand the nature of the defects.",
+    "Review packaging material thickness and strength through appropriate material-quality checks.",
+    "Inspect sealing equipment and package seals for gaps. Check cap-sealing quality and document inspection results.",
+    "Review label printing and verification processes to address missing product information, unclear batch numbers, and incorrectly printed labels.",
+    "Investigate PP080 separately to determine why containers broke during normal handling. Do not assign a confirmed cause without supporting evidence.",
+    "Prioritise human review of Safety Incident Notes PP062, PP065, PP066, PP068, and PP076.",
+    "Record inspection findings and supporting evidence before confirming any suspected cause.",
+    "Obtain supervisor review and approval before treating the report or any suspected cause as final."
+  ],
+  "validation": {
+    "status": "Passed",
+    "original_complaint_count": 30,
+    "grouped_complaint_count": 29,
+    "unclassified_count": 1,
+    "total_accounted_for": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": [],
+    "verification_status": "Passed"
+  },
+  "safety_incidents_flagged": [
+    {
+      "complaint_id": "PP062",
+      "category": "Cracking Defect",
+      "reason": "Safety Incident Note reporting cracked plastic containers.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP065",
+      "category": "Material Defect",
+      "reason": "Safety Incident Note reporting unusually thin plastic packaging material.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP066",
+      "category": "Sealing Defect",
+      "reason": "Safety Incident Note reporting gaps in the package seal.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP068",
+      "category": "Packaging Damage",
+      "reason": "Safety Incident Note reporting scratches and dents on delivered containers.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP076",
+      "category": "Labelling Defect",
+      "reason": "Safety Incident Note reporting an unclear printed batch number.",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP080",
+      "category": "Unclear / Unclassified",
+      "reason": "Containers broke during normal handling, but the available information does not establish the cause.",
+      "human_review_required": true
+    }
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

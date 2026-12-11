@@ -1,0 +1,77 @@
+{
+  "cause_counts": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 6,
+      "percentage": 20.00,
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ]
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 6,
+      "percentage": 20.00,
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ]
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ]
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 6,
+      "percentage": 20.00,
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ]
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.00,
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ]
+    }
+  ],
+  "unclassified_count": 1,
+  "original_total": 30,
+  "grouped_total": 29,
+  "total_accounted_for": 30,
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "verification_status": "Passed",
+  "verification_notes": "All 30 unique original complaint IDs were compared against the five classified groups and unclassified complaints. The five classified groups contain 29 unique complaint IDs, and 1 complaint (PP080) is listed separately as unclassified. All 30 original complaint IDs are accounted for exactly once. No missing, duplicate or unexpected IDs were identified. Category counts were recalculated using the actual complaint ID lists. The category counts are: Sealing Defect = 6, Labelling Defect = 6, Cracking Defect = 5, Material Defect = 6, Packaging Damage = 6. The sum of the five category counts (29) plus the unclassified count (1) equals the original total of 30. All percentages were calculated using 30 as the denominator and rounded to two decimal places. Verification completed successfully. Suspected defect categories are not confirmed root causes."
+}

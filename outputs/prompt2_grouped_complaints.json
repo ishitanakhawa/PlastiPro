@@ -1,0 +1,125 @@
+{
+  "groups": [
+    {
+      "group_id": "G001",
+      "cause_category": "Sealing Defect",
+      "complaint_ids": [
+        "PP014",
+        "PP032",
+        "PP055",
+        "PP066",
+        "PP114",
+        "PP009"
+      ],
+      "complaint_count": 6,
+      "common_defect": "Improper sealing of packages or bottle caps, resulting in open packages, gaps in seals or liquid leakage.",
+      "evidence": [
+        "PP014: Several packages were found open due to weak sealing.",
+        "PP032: Liquid was leaking from improperly closed caps.",
+        "PP055: The sealing machine appears to have left gaps in the package seal.",
+        "PP066: The sealing machine appears to have left gaps in the package seal.",
+        "PP114: Bottles are leaking because the caps were not sealed properly.",
+        "PP009: Bottles are leaking because the caps were not sealed properly."
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G002",
+      "cause_category": "Material Defect",
+      "complaint_ids": [
+        "PP065",
+        "PP107",
+        "PP092",
+        "PP070",
+        "PP104",
+        "PP037"
+      ],
+      "complaint_count": 6,
+      "common_defect": "Weak, thin, uneven or brittle plastic packaging material affecting its strength and durability.",
+      "evidence": [
+        "PP065: The plastic material used in the packaging was unusually thin.",
+        "PP107: Some plastic containers appeared to have uneven thickness.",
+        "PP092: The plastic material used in the packaging was unusually thin.",
+        "PP070: Customer reported weak packaging material that bends easily.",
+        "PP104: The packaging material was brittle and broke easily.",
+        "PP037: Customer reported weak packaging material that bends easily."
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G003",
+      "cause_category": "Packaging Damage",
+      "complaint_ids": [
+        "PP116",
+        "PP004",
+        "PP026",
+        "PP117",
+        "PP016",
+        "PP098"
+      ],
+      "complaint_count": 6,
+      "common_defect": "Physical damage to packaging or containers, including crushing, scratches and dents during handling or transportation.",
+      "evidence": [
+        "PP116: The packaging was crushed during transportation.",
+        "PP004: Multiple packages were found damaged when received.",
+        "PP026: The packaging was crushed during transportation.",
+        "PP117: Multiple packages were found damaged when received.",
+        "PP016: Multiple packages were found damaged when received.",
+        "PP098: Customer reported scratches and dents on delivered containers."
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G004",
+      "cause_category": "Labelling Defect",
+      "complaint_ids": [
+        "PP042",
+        "PP072",
+        "PP034",
+        "PP064",
+        "PP115",
+        "PP093"
+      ],
+      "complaint_count": 6,
+      "common_defect": "Incorrect, unclear, misplaced or missing printed information on product labels and packaging.",
+      "evidence": [
+        "PP042: The printed batch number was unclear and difficult to read.",
+        "PP072: Customer received bottles with incorrectly printed labels.",
+        "PP034: The product labels were placed upside down on several containers.",
+        "PP064: Some packages had missing product information on their labels.",
+        "PP115: Some packages had missing product information on their labels.",
+        "PP093: Customer received bottles with incorrectly printed labels."
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G005",
+      "cause_category": "Cracking Defect",
+      "complaint_ids": [
+        "PP045",
+        "PP052",
+        "PP047",
+        "PP067",
+        "PP007"
+      ],
+      "complaint_count": 5,
+      "common_defect": "Cracks observed in plastic packaging and containers, including cracks near the bottom and sides of bottles.",
+      "evidence": [
+        "PP045: Cracks were observed near the bottom of plastic packaging.",
+        "PP052: Customer reported cracks on the sides of delivered bottles.",
+        "PP047: Several plastic containers were found cracked during inspection.",
+        "PP067: Customer reported cracks on the sides of delivered bottles.",
+        "PP007: Several plastic containers were found cracked during inspection."
+      ],
+      "confidence": "High"
+    }
+  ],
+  "unclassified_complaints": [
+    {
+      "complaint_id": "PP080",
+      "reason": "Some containers broke during normal handling, but the complaint does not provide sufficient evidence to determine whether the issue resulted from weak material, cracking or physical packaging damage. The suspected cause cannot be confidently assigned to any predefined category."
+    }
+  ],
+  "total_complaints_processed": 30,
+  "grouping_status": "Completed"
+}

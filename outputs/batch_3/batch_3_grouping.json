@@ -1,0 +1,101 @@
+{
+  "groups": [
+    {
+      "group_id": "G001",
+      "cause_category": "Packaging Damage",
+      "complaint_ids": ["PP061", "PP068", "PP071"],
+      "complaint_count": 3,
+      "common_defect": "Physical scratches and dents on delivered containers.",
+      "evidence": [
+        "scratches and dents on delivered containers",
+        "scratches and dents on delivered containers",
+        "scratches and dents on delivered containers"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G002",
+      "cause_category": "Cracking Defect",
+      "complaint_ids": ["PP062", "PP063", "PP067", "PP078", "PP084", "PP089"],
+      "complaint_count": 6,
+      "common_defect": "Cracks in plastic containers or packaging, including cracks near the bottom and sides.",
+      "evidence": [
+        "plastic containers were found cracked",
+        "Cracks were observed near the bottom of plastic packaging",
+        "cracks on the sides of delivered bottles",
+        "cracks on the sides of delivered bottles",
+        "Cracks were observed near the bottom of plastic packaging",
+        "Cracks were observed near the bottom of plastic packaging"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G003",
+      "cause_category": "Labelling Defect",
+      "complaint_ids": ["PP064", "PP069", "PP072", "PP074", "PP076", "PP079", "PP085"],
+      "complaint_count": 7,
+      "common_defect": "Missing product information, unclear batch-number printing, or incorrectly printed labels.",
+      "evidence": [
+        "missing product information on their labels",
+        "printed batch number was unclear and difficult to read",
+        "incorrectly printed labels",
+        "incorrectly printed labels",
+        "printed batch number was unclear and difficult to read",
+        "missing product information on their labels",
+        "missing product information on their labels"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G004",
+      "cause_category": "Material Defect",
+      "complaint_ids": ["PP065", "PP070", "PP073", "PP081", "PP086"],
+      "complaint_count": 5,
+      "common_defect": "Unusually thin or weak packaging material that bends easily.",
+      "evidence": [
+        "plastic material used in the packaging was unusually thin",
+        "weak packaging material that bends easily",
+        "weak packaging material that bends easily",
+        "weak packaging material that bends easily",
+        "weak packaging material that bends easily"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G005",
+      "cause_category": "Sealing Defect",
+      "complaint_ids": ["PP066", "PP088", "PP090"],
+      "complaint_count": 3,
+      "common_defect": "Improper package sealing, including gaps in the seal and caps not sealed properly.",
+      "evidence": [
+        "left gaps in the package seal",
+        "left gaps in the package seal",
+        "caps were not sealed properly"
+      ],
+      "confidence": "High"
+    },
+    {
+      "group_id": "G006",
+      "cause_category": "Packaging Damage",
+      "complaint_ids": ["PP075", "PP077", "PP082", "PP083", "PP087"],
+      "complaint_count": 5,
+      "common_defect": "Packages or outer packaging found damaged when received.",
+      "evidence": [
+        "packages were found damaged when received",
+        "packages were found damaged when received",
+        "packages were found damaged when received",
+        "damaged outer packaging",
+        "damaged outer packaging"
+      ],
+      "confidence": "High"
+    }
+  ],
+  "unclassified_complaints": [
+    {
+      "complaint_id": "PP080",
+      "reason": "Containers broke during normal handling, but the supplied information does not establish whether the breakage resulted from a material weakness, a structural cracking defect, or another cause. Human review is required."
+    }
+  ],
+  "total_complaints_processed": 30,
+  "grouping_status": "Completed"
+}

@@ -1,0 +1,150 @@
+{
+  "report_title": "PlastiPro Quality Incident Summary - Batch 1",
+  "location": "Vadodara",
+  "executive_summary": "A total of 30 complaints (PP001–PP030) were analysed for the reporting period 2026-10-05 to 2026-11-12. The complaints were grouped into five suspected defect categories. Sealing Defect was the most frequently reported category, with 8 complaints (26.67%), followed by Packaging Damage with 7 complaints (23.33%). All 30 complaint IDs were accounted for exactly once, and the counting verification passed. The categories represent suspected defects only; no root cause is confirmed by the supplied information. Human review and supervisor approval are required.",
+  "reporting_period": {
+    "start_date": "2026-10-05",
+    "end_date": "2026-11-12"
+  },
+  "total_complaints": 30,
+  "root_cause_summary": [
+    {
+      "cause_category": "Sealing Defect",
+      "count": 8,
+      "percentage": 26.67,
+      "complaint_ids": [
+        "PP001",
+        "PP002",
+        "PP006",
+        "PP009",
+        "PP010",
+        "PP014",
+        "PP023",
+        "PP029"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Labelling Defect",
+      "count": 5,
+      "percentage": 16.67,
+      "complaint_ids": [
+        "PP003",
+        "PP005",
+        "PP012",
+        "PP018",
+        "PP030"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Cracking Defect",
+      "count": 6,
+      "percentage": 20.0,
+      "complaint_ids": [
+        "PP007",
+        "PP011",
+        "PP013",
+        "PP020",
+        "PP021",
+        "PP022"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Material Defect",
+      "count": 4,
+      "percentage": 13.33,
+      "complaint_ids": [
+        "PP015",
+        "PP019",
+        "PP025",
+        "PP027"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    },
+    {
+      "cause_category": "Packaging Damage",
+      "count": 7,
+      "percentage": 23.33,
+      "complaint_ids": [
+        "PP004",
+        "PP008",
+        "PP016",
+        "PP017",
+        "PP024",
+        "PP026",
+        "PP028"
+      ],
+      "cause_status": "Suspected - not confirmed"
+    }
+  ],
+  "key_findings": [
+    "Sealing Defect is the most frequently reported suspected defect category, accounting for 8 complaints (26.67%).",
+    "Packaging Damage is the second most frequent category, accounting for 7 complaints (23.33%).",
+    "Cracking Defect accounts for 6 complaints (20.0%), while Labelling Defect accounts for 5 complaints (16.67%).",
+    "Material Defect accounts for 4 complaints (13.33%).",
+    "No complaints were classified as Unclear or Unclassified in the supplied grouping output.",
+    "All 30 complaint IDs from PP001 to PP030 are accounted for exactly once in the verified grouping output.",
+    "The supplied records identify suspected defects and supporting evidence; they do not establish confirmed root causes.",
+    "Complaints PP004, PP006, PP015, PP019, PP022 and PP027 originated from Safety Incident Notes and require human review."
+  ],
+  "recommended_actions": [
+    "Inspect bottle caps and package sealing quality for the complaints grouped under Sealing Defect.",
+    "Review label placement, printed batch-number readability and completeness of product information for the complaints grouped under Labelling Defect.",
+    "Inspect affected bottles and containers for cracks and review the relevant handling and inspection records.",
+    "Check packaging material thickness, strength and consistency for the complaints grouped under Material Defect.",
+    "Inspect outer packaging and review transportation and handling records for the complaints grouped under Packaging Damage.",
+    "Give priority to human review of safety-related complaints PP004, PP006, PP015, PP019, PP022 and PP027.",
+    "Ask the relevant supervisors to review the supporting evidence and verify suspected causes before approving corrective or preventive actions."
+  ],
+  "validation": {
+    "status": "Passed",
+    "original_complaint_count": 30,
+    "total_accounted_for": 30,
+    "missing_ids": [],
+    "duplicate_ids": [],
+    "unexpected_ids": [],
+    "verification_notes": "The supplied Prompt 3 verification output reports that all 30 original complaint IDs are accounted for exactly once. Category counts total 30 and the verification status is Passed. This confirms the counting and ID checks, not the actual root causes."
+  },
+  "safety_incidents_flagged": [
+    {
+      "complaint_id": "PP004",
+      "source": "Safety Incident Note",
+      "suspected_category": "Packaging Damage",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP006",
+      "source": "Safety Incident Note",
+      "suspected_category": "Sealing Defect",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP015",
+      "source": "Safety Incident Note",
+      "suspected_category": "Material Defect",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP019",
+      "source": "Safety Incident Note",
+      "suspected_category": "Material Defect",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP022",
+      "source": "Safety Incident Note",
+      "suspected_category": "Cracking Defect",
+      "human_review_required": true
+    },
+    {
+      "complaint_id": "PP027",
+      "source": "Safety Incident Note",
+      "suspected_category": "Material Defect",
+      "human_review_required": true
+    }
+  ],
+  "human_review_required": true,
+  "supervisor_approval": "Pending"
+}

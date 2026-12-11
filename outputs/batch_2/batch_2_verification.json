@@ -1,0 +1,54 @@
+{
+  "batch_name": "Batch 2",
+  "original_total": 30,
+  "grouped_total": 30,
+  "category_summary": [
+    {
+      "category": "Sealing Defect",
+      "count": 7,
+      "percentage": 23.33
+    },
+    {
+      "category": "Labelling Defect",
+      "count": 5,
+      "percentage": 16.67
+    },
+    {
+      "category": "Cracking Defect",
+      "count": 8,
+      "percentage": 26.67
+    },
+    {
+      "category": "Material Defect",
+      "count": 4,
+      "percentage": 13.33
+    },
+    {
+      "category": "Packaging Damage",
+      "count": 6,
+      "percentage": 20.00
+    },
+    {
+      "category": "Unclear / Unclassified",
+      "count": 0,
+      "percentage": 0.00
+    }
+  ],
+  "unclassified_count": 0,
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "total_accounted_for": 30,
+  "verification_status": "Passed",
+  "verification_passed": true,
+  "verification_notes": [
+    "The original complaint total is 30.",
+    "The grouped total is 30.",
+    "All 30 original complaint IDs (PP031 to PP060) are present in the grouped data.",
+    "No complaint IDs are missing, duplicated, or unexpected.",
+    "Every complaint ID has been used exactly once.",
+    "The category counts add up to 30, including the Unclear / Unclassified category.",
+    "All category percentages were calculated using 30 as the denominator and rounded to two decimal places.",
+    "The count and ID verification has passed. This confirms the grouping totals and ID accounting only; it does not confirm the actual root causes or suspected defect classifications."
+  ]
+}
